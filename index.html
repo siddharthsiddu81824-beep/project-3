@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodShare Tamil Nadu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+            <div class="brand-icon">🍲</div>
+            <div>
+                <h2>FoodShare</h2>
+                <small>TAMIL NADU</small>
+            </div>
+        </div>
+
+        <div class="menu-title">MAIN MENU</div>
+
+        <nav>
+            <a href="#" class="nav-link active" data-page="home">⌂ <span>Dashboard</span></a>
+            <a href="#" class="nav-link" data-page="about">♡ <span>About Us</span></a>
+            <a href="#" class="nav-link" data-page="donate">＋ <span>Donate Food</span></a>
+            <a href="#" class="nav-link" data-page="find">⌕ <span>Find Food</span></a>
+            <a href="#" class="nav-link" data-page="request">▤ <span>Food Request</span></a>
+            <a href="#" class="nav-link" data-page="ngo">♧ <span>NGO Registration</span></a>
+            <a href="#" class="nav-link" data-page="volunteer">♙ <span>Volunteer</span></a>
+            <a href="#" class="nav-link" data-page="tracking">◎ <span>Track Donation</span></a>
+            <a href="#" class="nav-link" data-page="safety">✚ <span>Food Safety</span></a>
+            <a href="#" class="nav-link" data-page="contact">✉ <span>Contact Us</span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="help-card">
+                <span>💜</span>
+                <h3>Save Food, Save Lives</h3>
+                <p>Every meal matters.</p>
+            </div>
+            <small>© 2026 FoodShare TN</small>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <div>
+                <h3 id="pageTitle">Dashboard</h3>
+                <small>Food Sharing Community Platform</small>
+            </div>
+            <div class="profile">
+                <span>🟠</span>
+                <div>
+                    <strong>Community User</strong>
+                    <small>Tamil Nadu</small>
+                </div>
+            </div>
+        </header>
+
+        <div class="page-container">
+
+            <!-- HOME -->
+            <section class="page active" id="home">
+                <div class="welcome">
+                    <div>
+                        <span class="tag">WELCOME TO FOODSHARE</span>
+                        <h1>Share Food.<br><span>Spread Happiness.</span></h1>
+                        <p>Connecting food donors, NGOs and volunteers across Tamil Nadu to reduce food waste and fight hunger.</p>
+                        <button class="primary-btn" onclick="showPage('donate')">Donate Food →</button>
+                        <button class="outline-btn" onclick="showPage('find')">Find Food</button>
+                    </div>
+                    <div class="hero-art">
+                        <div class="food-circle">🍱</div>
+                        <div class="floating f1">🥗 Fresh Food</div>
+                        <div class="floating f2">💚 Zero Waste</div>
+                        <div class="floating f3">🤝 Share Love</div>
+                    </div>
+                </div>
+
+                <div class="stats">
+                    <div class="stat-card">
+                        <span>🍱</span>
+                        <h2 id="totalDonations">0</h2>
+                        <p>Food Donations</p>
+                    </div>
+                    <div class="stat-card">
+                        <span>🤝</span>
+                        <h2 id="totalVolunteers">0</h2>
+                        <p>Volunteers</p>
+                    </div>
+                    <div class="stat-card">
+                        <span>🏢</span>
+                        <h2 id="totalNGOs">0</h2>
+                        <p>Registered NGOs</p>
+                    </div>
+                    <div class="stat-card">
+                        <span>📦</span>
+                        <h2 id="totalRequests">0</h2>
+                        <p>Food Requests</p>
+                    </div>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Quick Actions</h2>
+                        <p>Choose what you want to do today.</p>
+                    </div>
+                </div>
+
+                <div class="quick-grid">
+                    <div class="quick-card" onclick="showPage('donate')">
+                        <span>🍛</span><h3>Donate Food</h3><p>Share extra meals.</p>
+                    </div>
+                    <div class="quick-card" onclick="showPage('find')">
+                        <span>🔎</span><h3>Find Food</h3><p>Explore available food.</p>
+                    </div>
+                    <div class="quick-card" onclick="showPage('volunteer')">
+                        <span>🚴</span><h3>Become Volunteer</h3><p>Help deliver food.</p>
+                    </div>
+                    <div class="quick-card" onclick="showPage('ngo')">
+                        <span>🏢</span><h3>Join as NGO</h3><p>Support communities.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ABOUT -->
+            <section class="page" id="about">
+                <div class="page-heading">
+                    <span class="tag">OUR PURPOSE</span>
+                    <h1>About FoodShare</h1>
+                    <p>Building a hunger-free and food-conscious Tamil Nadu.</p>
+                </div>
+
+                <div class="about-layout">
+                    <div class="about-main">
+                        <div class="about-icon">🌍</div>
+                        <h2>Food is for sharing, not wasting.</h2>
+                        <p>FoodShare Tamil Nadu is a community platform designed to connect people and organizations who have surplus food with people who need it.</p>
+                        <p>Our platform encourages responsible food donation, volunteer participation and collaboration with NGOs across all 38 districts.</p>
+                    </div>
+                    <div class="about-side">
+                        <div class="info-card"><span>🎯</span><h3>Our Mission</h3><p>Reduce food waste and make safe surplus food accessible to people in need.</p></div>
+                        <div class="info-card"><span>🌱</span><h3>Our Vision</h3><p>A Tamil Nadu where every person has access to nutritious food.</p></div>
+                        <div class="info-card"><span>💜</span><h3>Our Values</h3><p>Kindness, responsibility, equality and community participation.</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DONATE -->
+            <section class="page" id="donate">
+                <div class="page-heading">
+                    <span class="tag">MAKE A DIFFERENCE</span>
+                    <h1>Donate Food</h1>
+                    <p>Turn your extra food into someone's happiness.</p>
+                </div>
+
+                <div class="form-layout">
+                    <div class="form-card">
+                        <h2>Food Donation Details</h2>
+                        <form id="donationForm">
+                            <div class="form-grid">
+                                <label>Donor Name<input id="donorName" required placeholder="Enter your name"></label>
+                                <label>Mobile Number<input id="donorPhone" required type="tel" placeholder="10-digit number"></label>
+                                <label>Food Name<input id="foodName" required placeholder="Example: Rice meals"></label>
+                                <label>Food Category
+                                    <select id="foodCategory" required>
+                                        <option value="">Select category</option>
+                                        <option>Cooked Food</option>
+                                        <option>Fruits</option>
+                                        <option>Vegetables</option>
+                                        <option>Packaged Food</option>
+                                        <option>Groceries</option>
+                                    </select>
+                                </label>
+                                <label>Quantity<input id="foodQuantity" required placeholder="Example: 20 meals"></label>
+                                <label>District
+                                    <select id="donorDistrict" class="district-select" required></select>
+                                </label>
+                                <label>Pickup Location<input id="donorLocation" required placeholder="Area / Address"></label>
+                                <label>Available Until<input id="foodExpiry" type="datetime-local" required></label>
+                            </div>
+                            <label class="full-label">Additional Information<textarea id="donorNotes" placeholder="Food details, instructions..."></textarea></label>
+                            <button class="primary-btn" type="submit">Submit Donation →</button>
+                        </form>
+                    </div>
+                    <div class="side-note">
+                        <span>💜</span>
+                        <h2>Your food can change a life.</h2>
+                        <p>Before donating, ensure the food is fresh, hygienically prepared and safely packed.</p>
+                        <div class="note-line">✓ Fresh and safe food</div>
+                        <div class="note-line">✓ Proper food packaging</div>
+                        <div class="note-line">✓ Clear pickup information</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FIND FOOD -->
+            <section class="page" id="find">
+                <div class="page-heading">
+                    <span class="tag">AVAILABLE DONATIONS</span>
+                    <h1>Find Food</h1>
+                    <p>Discover food donations shared by your community.</p>
+                </div>
+
+                <div class="filter-bar">
+                    <input id="searchFood" placeholder="Search food name...">
+                    <select id="filterDistrict" class="district-select"></select>
+                    <select id="filterCategory">
+                        <option value="">All Categories</option>
+                        <option>Cooked Food</option>
+                        <option>Fruits</option>
+                        <option>Vegetables</option>
+                        <option>Packaged Food</option>
+                        <option>Groceries</option>
+                    </select>
+                </div>
+                <div class="food-list" id="foodList">
+                    <div class="empty-state">🍱<h3>No donations available yet</h3><p>New food donations will appear here.</p></div>
+                </div>
+            </section>
+
+            <!-- REQUEST -->
+            <section class="page" id="request">
+                <div class="page-heading">
+                    <span class="tag">REQUEST SUPPORT</span>
+                    <h1>Food Request</h1>
+                    <p>Submit a request for food assistance.</p>
+                </div>
+                <div class="form-card request-card">
+                    <h2>Request Food Assistance</h2>
+                    <form id="requestForm">
+                        <div class="form-grid">
+                            <label>Applicant Name<input id="requestName" required placeholder="Full name"></label>
+                            <label>Contact Number<input id="requestPhone" required type="tel" placeholder="Mobile number"></label>
+                            <label>District<select id="requestDistrict" class="district-select" required></select></label>
+                            <label>People Required For<input id="requestPeople" required type="number" min="1" placeholder="Number of people"></label>
+                            <label>Food Preference<select id="requestType"><option>Any Food</option><option>Vegetarian</option><option>Non-Vegetarian</option></select></label>
+                            <label>Urgency<select id="requestUrgency"><option>Normal</option><option>Urgent</option><option>Very Urgent</option></select></label>
+                        </div>
+                        <label class="full-label">Address<textarea id="requestAddress" required placeholder="Enter delivery / pickup address"></textarea></label>
+                        <button class="primary-btn">Submit Request →</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- NGO -->
+            <section class="page" id="ngo">
+                <div class="page-heading">
+                    <span class="tag">ORGANIZATION PARTNERS</span>
+                    <h1>NGO Registration</h1>
+                    <p>Join our network and help more communities.</p>
+                </div>
+                <div class="form-card">
+                    <h2>Register Your Organization</h2>
+                    <form id="ngoForm">
+                        <div class="form-grid">
+                            <label>Organization Name<input id="ngoName" required></label>
+                            <label>Registration Number<input id="ngoReg" required></label>
+                            <label>Contact Person<input id="ngoPerson" required></label>
+                            <label>Mobile Number<input id="ngoPhone" required type="tel"></label>
+                            <label>Email Address<input id="ngoEmail" type="email" required></label>
+                            <label>District<select id="ngoDistrict" class="district-select" required></select></label>
+                        </div>
+                        <label class="full-label">Organization Address<textarea id="ngoAddress" required></textarea></label>
+                        <button class="primary-btn">Register NGO →</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- VOLUNTEER -->
+            <section class="page" id="volunteer">
+                <div class="page-heading">
+                    <span class="tag">BE THE CHANGE</span>
+                    <h1>Become a Volunteer</h1>
+                    <p>Your time and kindness can help deliver hope.</p>
+                </div>
+                <div class="form-card">
+                    <h2>Volunteer Registration</h2>
+                    <form id="volunteerForm">
+                        <div class="form-grid">
+                            <label>Full Name<input id="volName" required></label>
+                            <label>Mobile Number<input id="volPhone" required type="tel"></label>
+                            <label>Email<input id="volEmail" type="email"></label>
+                            <label>District<select id="volDistrict" class="district-select" required></select></label>
+                            <label>Availability<select id="volTime"><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Flexible</option></select></label>
+                            <label>Transport<select id="volTransport"><option>Two Wheeler</option><option>Car</option><option>Bicycle</option><option>Walking</option><option>Other</option></select></label>
+                        </div>
+                        <label class="full-label">Why do you want to volunteer?<textarea id="volReason"></textarea></label>
+                        <button class="primary-btn">Join as Volunteer →</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- TRACKING -->
+            <section class="page" id="tracking">
+                <div class="page-heading">
+                    <span class="tag">DONATION STATUS</span>
+                    <h1>Track Donation</h1>
+                    <p>Check your donation using its tracking ID.</p>
+                </div>
+                <div class="tracking-card">
+                    <div class="track-icon">📦</div>
+                    <h2>Where is your donation?</h2>
+                    <p>Enter the tracking ID received after donation.</p>
+                    <div class="track-input">
+                        <input id="trackingInput" placeholder="Example: FS123456">
+                        <button class="primary-btn" onclick="trackDonation()">Track Now</button>
+                    </div>
+                    <div id="trackingResult"></div>
+                </div>
+            </section>
+
+            <!-- SAFETY -->
+            <section class="page" id="safety">
+                <div class="page-heading">
+                    <span class="tag">DONATION RESPONSIBILITY</span>
+                    <h1>Food Safety Guidelines</h1>
+                    <p>Safe food sharing protects everyone.</p>
+                </div>
+                <div class="safety-grid">
+                    <div class="safety-card"><span>🧼</span><h3>Hygiene First</h3><p>Wash hands and use clean utensils while preparing food.</p></div>
+                    <div class="safety-card"><span>🌡️</span><h3>Safe Temperature</h3><p>Keep food at safe temperatures and avoid leaving perishables unrefrigerated.</p></div>
+                    <div class="safety-card"><span>📦</span><h3>Proper Packaging</h3><p>Use clean, food-grade containers and seal them properly.</p></div>
+                    <div class="safety-card"><span>⏰</span><h3>Freshness</h3><p>Donate food while it is fresh and within its safe consumption period.</p></div>
+                    <div class="safety-card"><span>🏷️</span><h3>Food Information</h3><p>Clearly mention preparation time and possible allergens.</p></div>
+                    <div class="safety-card"><span>🚫</span><h3>Never Donate</h3><p>Do not share spoiled, contaminated or unsafe food.</p></div>
+                </div>
+            </section>
+
+            <!-- CONTACT -->
+            <section class="page" id="contact">
+                <div class="page-heading">
+                    <span class="tag">GET IN TOUCH</span>
+                    <h1>Contact FoodShare</h1>
+                    <p>We welcome your ideas, questions and support.</p>
+                </div>
+                <div class="contact-layout">
+                    <div class="contact-info">
+                        <h2>Let's connect.</h2>
+                        <p>Work together to build a caring food-sharing community.</p>
+                        <div>📍 Tamil Nadu, India</div>
+                        <div>✉️ support@foodsharetn.org</div>
+                        <div>☎️ +91 90000 00000</div>
+                        <div>🕒 Monday – Saturday</div>
+                    </div>
+                    <div class="form-card">
+                        <h2>Send a Message</h2>
+                        <form id="contactForm">
+                            <label>Your Name<input id="contactName" required></label>
+                            <label>Email Address<input id="contactEmail" type="email" required></label>
+                            <label>Subject<input id="contactSubject" required></label>
+                            <label>Message<textarea id="contactMessage" required></textarea></label>
+                            <button class="primary-btn">Send Message →</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
